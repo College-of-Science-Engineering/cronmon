@@ -249,7 +249,7 @@ jobs:
           ./envdiff.sh .env.example .env | tee -a envdiff.txt
 
       - name: Upload env diff artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: envdiff
           path: /var/www/html/envdiff.txt
